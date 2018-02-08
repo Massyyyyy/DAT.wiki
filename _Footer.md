@@ -1,0 +1,1 @@
+We are willing to share our information and advances which we have so far made in Iran with you. Keeping in touch with you would be our pleasure.
